@@ -1,0 +1,49 @@
+
+> infralith-main@1.0.0 build
+> cross-env NODE_OPTIONS='--max-old-space-size=4096' next build
+
+ ΓÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\ADITYA RAJ SINGH\package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * C:\Users\ADITYA RAJ SINGH\Desktop\infralith-main\infralith-main\package-lock.json
+
+   Γû▓ Next.js 15.5.12
+   - Experiments (use with caution):
+     ┬╖ serverActions
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully in 1619ms
+   Skipping validation of types
+   Linting ...
+   Collecting page data ...
+   Generating static pages (0/12) ...
+   Generating static pages (3/12) 
+   Generating static pages (6/12) 
+   Generating static pages (9/12) 
+ Γ£ô Generating static pages (12/12)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+Γöî Γùï /                                      160 B         106 kB
+Γö£ Γùï /_not-found                            996 B         103 kB
+Γö£ Γùï /analyzer                              145 B         102 kB
+Γö£ ╞Æ /api/auth/[...nextauth]                145 B         102 kB
+Γö£ ╞Æ /api/infralith/approve                 145 B         102 kB
+Γö£ ╞Æ /api/infralith/upload                  145 B         102 kB
+Γö£ ╞Æ /api/news                              145 B         102 kB
+Γö£ Γùï /creator                               145 B         102 kB
+Γö£ Γùï /dashboard                             145 B         102 kB
+Γö£ Γùï /onboarding                            145 B         102 kB
+Γöö Γùï /trending                              145 B         102 kB
++ First Load JS shared by all             102 kB
+  Γö£ chunks/255-ebd51be49873d76c.js         46 kB
+  Γö£ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  Γöö other shared chunks (total)             2 kB
+
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+
